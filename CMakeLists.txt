@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.19)
+project(Amanati LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_AUTOMOC ON)
+find_package(Qt6 REQUIRED COMPONENTS Quick QuickControls2 QuickDialogs2)
+qt_add_executable(Amanati main.cpp)
+qt_add_resources(Amanati "ui" PREFIX "/app" FILES Main.qml)
+target_link_libraries(Amanati PRIVATE Qt6::Quick Qt6::QuickControls2 Qt6::QuickDialogs2)
